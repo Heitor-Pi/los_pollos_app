@@ -3,6 +3,7 @@ import { Image, Pressable, ScrollView, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useNavigation } from "@react-navigation/native";
 import logo from "../../assets/images/logo.png";
+import deliveryMap from "../../assets/images/delivery_map.jpg";
 import iconBack from "../../assets/images/icons/icon_back.png";
 import iconPhone from "../../assets/images/icons/icon_phone.png";
 import { styles } from "./style";
@@ -34,20 +35,11 @@ export const OrderTrackingScreen = () => {
 
       <ScrollView contentContainerStyle={styles.scrollContent}>
         <View style={styles.mapContainer}>
-          {/* Stylized map roads */}
-          <View style={styles.roadH1} />
-          <View style={styles.roadH2} />
-          <View style={styles.roadV1} />
-          <View style={styles.roadV2} />
-          <View style={styles.roadDiag1} />
-          <View style={styles.roadDiag2} />
-
-          {/* Red delivery route segments */}
-          <View style={styles.routeSeg1} />
-          <View style={styles.routeSeg2} />
-          <View style={styles.routeSeg3} />
-          <View style={styles.routeSeg4} />
-          <View style={styles.routeSeg5} />
+          <Image
+            source={deliveryMap}
+            style={styles.mapImage}
+            resizeMode="cover"
+          />
 
           {/* Origin pin */}
           <View style={styles.originRow}>
